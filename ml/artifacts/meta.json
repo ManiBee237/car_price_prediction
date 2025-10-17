@@ -1,0 +1,97 @@
+{
+  "brands": [
+    "Ford",
+    "Honda",
+    "Hyundai",
+    "Mahindra",
+    "Maruti",
+    "Tata",
+    "Toyota",
+    "Volkswagen"
+  ],
+  "fuel_types": [
+    "CNG",
+    "Diesel",
+    "Petrol"
+  ],
+  "transmissions": [
+    "AMT",
+    "Automatic",
+    "CVT",
+    "DCT",
+    "Manual"
+  ],
+  "conditions": [
+    "Excellent",
+    "Fair",
+    "Good"
+  ],
+  "models_by_brand": {
+    "Ford": [
+      "EcoSport",
+      "Figo",
+      "Focus"
+    ],
+    "Honda": [
+      "City",
+      "Civic",
+      "Jazz"
+    ],
+    "Hyundai": [
+      "Creta",
+      "Verna",
+      "i20"
+    ],
+    "Mahindra": [
+      "Bolero",
+      "XUV300"
+    ],
+    "Maruti": [
+      "Baleno",
+      "Dzire",
+      "Swift"
+    ],
+    "Tata": [
+      "Altroz",
+      "Nexon"
+    ],
+    "Toyota": [
+      "Camry",
+      "Corolla",
+      "Yaris"
+    ],
+    "Volkswagen": [
+      "Polo",
+      "Vento"
+    ]
+  },
+  "ranges": {
+    "year": [
+      2012.0,
+      2023.0
+    ],
+    "engine_size": [
+      1.0,
+      3.5
+    ],
+    "mileage": [
+      8000.0,
+      208266.0
+    ],
+    "price": [
+      213000.0,
+      2655000.0
+    ]
+  },
+  "schema": {
+    "brand": "brand",
+    "model": "model",
+    "fuel": "fuel",
+    "transmission": "transmission",
+    "condition": "condition",
+    "year": "year",
+    "engine_size": "engine_size",
+    "kms_driven": "kms_driven",
+    "price": "price"
+  }
+}

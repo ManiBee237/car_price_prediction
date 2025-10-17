@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+/* ============ Solid Theme (no gradients) ============ */
+@theme {
+  --color-primary: #BF092F;   /* crimson */
+  --color-secondary: #132440; /* deep blue */
+  --color-accent: #3B9797;    /* teal */
+  --color-bg-deep: #132440;   /* navy background */
+  --color-surface: #ffffff;   /* cards */
+  --color-text: #0f172a;      /* slate-900 */
+  --color-muted: #64748b;     /* slate-500 */
+  --color-success: #16a34a;   /* green */
+  --shadow-lg: 0 10px 25px -5px rgb(0 0 0 / 0.2);
+}
+
+.seg .pill {
+  @apply px-3 py-1.5 rounded-xl text-sm border transition inline-flex items-center gap-1.5;
+  background: #fff;
+  color: var(--color-secondary);
+  border-color: rgb(203 213 225); /* slate-300 */
+}
+.seg .pill:hover { border-color: var(--color-accent); }
+
+/* ✅ ACTIVE: always filled red with white text */
+.seg .pill[data-active="true"]{
+  background: #7d93d8 !important;
+  color: #fff !important;
+  border-color: #666666 !important;
+  box-shadow: 0 0 0 2px color-mix(in oklab, var(--color-accent) 80%, transparent);
+}
+
+/* Optional: clearer focus for keyboard users */
+.seg .pill:focus-visible{
+  outline: none;
+  box-shadow: 0 0 0 2px var(--color-accent);
+}
+
+/* App background: solid */
+body { background: var(--color-bg-deep); }
+
+/* Containers & Cards */
+.container-box { @apply max-w-6xl mx-auto p-6 md:p-8; }
+.card { @apply bg-white rounded-2xl border border-slate-200 shadow-xl; box-shadow: var(--shadow-lg); }
+.card-inner { @apply p-6 md:p-8; }
+.surface { @apply bg-white rounded-2xl border border-slate-200; }
+
+/* Buttons */
+.btn { @apply inline-flex items-center gap-2 px-4 py-2 rounded-xl font-medium transition active:scale-[.98] focus:outline-none focus:ring-2; }
+.btn-primary { @apply text-white border-0 focus:ring-[--color-accent]; background: var(--color-primary); }
+.btn-primary:hover { filter: brightness(0.95); }
+.btn-ghost { @apply bg-white border border-slate-200 hover:bg-slate-50; }
+
+/* Inputs */
+.input { @apply w-full rounded-xl border border-slate-300 bg-white px-3 py-2 focus:outline-none focus:ring-2 focus:ring-[--color-accent] placeholder:text-slate-400; }
+.label { @apply text-sm font-medium text-slate-700 mb-1; }
+.help { @apply text-xs text-slate-500; }
+
+/* Headings (solid colors, no gradient) */
+.h1 { @apply text-xl md:text-2xl font-bold text-[--color-secondary]; }
+.h2 { @apply text-lg md:text-xl font-semibold text-[--color-secondary]; }
+
+/* Pills & Spinner */
+.pill { @apply inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold; }
+.pill-ok { @apply bg-emerald-100 text-emerald-700; }
+.spinner { width: 1.1rem; height: 1.1rem; border: 3px solid rgb(226 232 240); border-top-color: var(--color-accent); border-radius: 9999px; animation: spin .8s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg) } }
